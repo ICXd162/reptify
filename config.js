@@ -4,7 +4,7 @@ window.REPTIFY_CONFIG = {
   SHEET_ID: "14jM9suA3PMk9rZ-cGUjCbNLu73u4Fawo0vWld0r_0QI",
   SHEET_TAB: "animals",
   // LIFF ID from LINE Developers (looks like 1234567890-AbCdEfGh). Empty = plain web mode
-  LIFF_ID: "",
+  LIFF_ID: "2013290416-iqEl8hRN",
   LINE_OA: "@821bigom",
   MESSENGER_URL: "https://m.me/61594979743510",
   SHOP_NAME: "Reptify",
