@@ -234,12 +234,11 @@
     var sp = speciesList();
     if (state.species !== "all" && !sp.some(function (s) { return s.name === state.species; })) state.species = "all";
     var list = sorted(state.animals.filter(function (a) { return state.species === "all" || a.species === state.species; }));
-    var nSale = forSale().length;
     var nList = list.filter(function (a) { return !isRes(a); }).length;
 
-    var tabs = '<button class="tab" role="tab" data-sp="all" aria-selected="' + (state.species === "all") + '"><span class="th">ทั้งหมด</span><sup>' + nSale + "</sup></button>" +
+    var tabs = '<button class="tab" role="tab" data-sp="all" aria-selected="' + (state.species === "all") + '"><span class="th">ทั้งหมด</span></button>' +
       sp.map(function (s) {
-        return '<button class="tab" role="tab" data-sp="' + esc(s.name) + '" aria-selected="' + (state.species === s.name) + '">' + esc(s.name) + "<sup>" + s.n + "</sup></button>";
+        return '<button class="tab" role="tab" data-sp="' + esc(s.name) + '" aria-selected="' + (state.species === s.name) + '">' + esc(s.name) + "</button>";
       }).join("");
 
     var body;
@@ -248,7 +247,7 @@
     } else if (!list.length) {
       body = '<div class="empty"><h2>ยังไม่มีตัวที่พร้อมขาย</h2><p>ตัวใหม่กำลังจะมา ทักร้านใน LINE ' + esc(C.LINE_OA) + " เพื่อถามล่วงหน้าได้เลย</p></div>";
     } else {
-      var bar = list.length > 1 ? '<div class="bar"><span class="cnt">' + (nList ? nList + " ตัวพร้อมขาย" : "จองแล้วทั้งหมด") + "</span>" +
+      var bar = list.length > 1 ? '<div class="bar"><span class="cnt">' + (nList ? "" : "จองแล้วทั้งหมด") + "</span>" +
         '<label class="sort"><span>เรียง</span><select id="sort" aria-label="เรียงรายการ">' +
         SORTS.map(function (o) { return '<option value="' + o[0] + '"' + (state.sort === o[0] ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") +
         "</select></label></div>" : "";
@@ -257,7 +256,7 @@
 
     app.innerHTML =
       '<header class="mast"><div class="wrap"><h1 class="logo" aria-label="' + esc(shop) + '">' + wordmark() + "</h1>" +
-      '<div class="intro"><p>สัตว์พร้อมย้ายบ้าน <b>' + nSale + " ตัว</b> แตะเพื่อดูรูปและรายละเอียด</p>" +
+      '<div class="intro"><p>สัตว์พร้อมย้ายบ้าน แตะเพื่อดูรูปและรายละเอียด</p>' +
       (stamp() ? '<span class="upd">อัปเดต ' + esc(stamp()) + "</span>" : "") + "</div></div></header>" +
       (state.animals.length > 1 && sp.length > 1 ? '<nav class="tabs" role="tablist" aria-label="เลือกสายพันธุ์"><div class="row">' + tabs + "</div></nav>" : "") +
       '<main class="wrap">' + body + "</main>" + (state.error ? "" : howTo()) +
