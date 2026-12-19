@@ -468,7 +468,11 @@
   function interested(a) {
     var text = messageFor(a);
     if (state.liff && window.liff) {
-      window.liff.sendMessages([{ type: "text", text: text }])
+      // "สนใจตัวนี้" goes alone first so the LINE keyword auto-reply (payment details) matches it exactly
+      window.liff.sendMessages([
+        { type: "text", text: "สนใจตัวนี้" },
+        { type: "text", text: text.replace(/^สนใจตัวนี้\n/, "") }
+      ])
         .then(function () { window.liff.closeWindow(); })
         .catch(function () { location.href = lineUrl(text); });
       return;
