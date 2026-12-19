@@ -164,8 +164,9 @@
     return '<section class="how" aria-labelledby="how-h"><div class="wrap"><div class="plate">' +
       '<h2 id="how-h">ซื้อยังไง</h2><ol>' +
       '<li><i>' + ic("chat-circle-dots") + '</i><b>ทักร้าน บอกรหัส</b><span>กด สนใจตัวนี้ แล้วเลือก LINE หรือ Messenger</span></li>' +
-      "<li><i>" + ic("hand-coins") + "</i><b>ชำระเงิน</b><span>ส่งสลิปมาในแชท</span></li>" +
-      "<li><i>" + ic("truck") + "</i><b>รับตัว</b>" + shipChips() + "</li>" +
+      "<li><i>" + ic("seal-check") + "</i><b>ร้านเช็กว่าตัวยังว่าง</b><span>ยืนยันกับคุณ แล้วส่งรายละเอียดการชำระเงินให้ในแชท</span></li>" +
+      "<li><i>" + ic("hand-coins") + "</i><b>โอน ส่งสลิป</b><span>ส่งสลิปมาในแชท</span></li>" +
+      "<li><i>" + ic("truck") + "</i><b>ร้านยืนยันออเดอร์</b><span>แจ้งรายละเอียดการจัดส่งให้ทีหลัง</span>" + shipChips() + "</li>" +
       "</ol>" + glossary() + "</div></div></section>";
   }
 
