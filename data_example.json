@@ -1,0 +1,90 @@
+[
+ {
+  "code": "GK-LG-F-002",
+  "species": "Leopard Gecko",
+  "morph": "Black Night",
+  "sex": "FEMALE",
+  "birthYear": 2026,
+  "price": 1800,
+  "photos": "img/GK-LG-F-002_IMG_8287.jpg,img/GK-LG-F-002_IMG_8288.jpg,img/GK-LG-F-002_IMG_8289.jpg,img/GK-LG-F-002_IMG_8290.jpg",
+  "status": "AVAILABLE",
+  "updatedAt": 1797609600000
+ },
+ {
+  "code": "SN-BP-F-004",
+  "species": "Ball Python",
+  "morph": "Cinnamon",
+  "sex": "FEMALE",
+  "birthYear": 2025,
+  "price": 1200,
+  "photos": "",
+  "status": "AVAILABLE",
+  "updatedAt": 1797609600000
+ },
+ {
+  "code": "SN-RS-F-002",
+  "species": "Rat Snake",
+  "morph": "Pink Eyes",
+  "sex": "FEMALE",
+  "birthYear": 2026,
+  "price": 2500,
+  "photos": "img/SN-RS-F-002_IMG_8262.jpg,img/SN-RS-F-002_IMG_8263.jpg,img/SN-RS-F-002_IMG_8264.jpg,img/SN-RS-F-002_IMG_8266.jpg",
+  "status": "AVAILABLE",
+  "updatedAt": 1797609600000
+ },
+ {
+  "code": "GK-LG-F-003",
+  "species": "Leopard Gecko",
+  "morph": "Mandarin Tangerine",
+  "sex": "FEMALE",
+  "birthYear": 2026,
+  "price": 2200,
+  "photos": "img/GK-LG-F-003_IMG_8298.jpg,img/GK-LG-F-003_IMG_8303.jpg,img/GK-LG-F-003_IMG_8304.jpg,img/GK-LG-F-003_IMG_8306.jpg",
+  "status": "AVAILABLE",
+  "updatedAt": 1797609600000
+ },
+ {
+  "code": "SN-RS-M-001",
+  "species": "Rat Snake",
+  "morph": "Pink eyes",
+  "sex": "MALE",
+  "birthYear": 2026,
+  "price": 2000,
+  "photos": "img/SN-RS-M-001_IMG_8254.jpg,img/SN-RS-M-001_IMG_8255.jpg,img/SN-RS-M-001_IMG_8256.jpg,img/SN-RS-M-001_IMG_8259.jpg",
+  "status": "AVAILABLE",
+  "updatedAt": 1797609600000
+ },
+ {
+  "code": "GK-LG-M-004",
+  "species": "Leopard Gecko",
+  "morph": "WY Tremper",
+  "sex": "MALE",
+  "birthYear": "",
+  "price": 2000,
+  "photos": "img/GK-LG-M-004_IMG_8279.jpg,img/GK-LG-M-004_IMG_8280.jpg,img/GK-LG-M-004_IMG_8281.jpg,img/GK-LG-M-004_IMG_8282.jpg",
+  "status": "AVAILABLE",
+  "updatedAt": 1797609600000
+ },
+ {
+  "code": "GK-LG-U-005",
+  "species": "Leopard Gecko",
+  "morph": "WY Tremper",
+  "sex": "UNKNOWN",
+  "birthYear": 2026,
+  "price": 1800,
+  "photos": "img/GK-LG-U-005_IMG_8307.jpg,img/GK-LG-U-005_IMG_8308.jpg,img/GK-LG-U-005_IMG_8309.jpg,img/GK-LG-U-005_IMG_8311.jpg",
+  "status": "RESERVED",
+  "updatedAt": 1797609600000
+ },
+ {
+  "code": "GK-LG-F-001",
+  "species": "Leopard Gecko",
+  "morph": "normal",
+  "sex": "FEMALE",
+  "birthYear": 2026,
+  "price": 1200,
+  "photos": "img/GK-LG-F-001_IMG_8292.jpg,img/GK-LG-F-001_IMG_8294.jpg,img/GK-LG-F-001_IMG_8296.jpg,img/GK-LG-F-001_IMG_8297.jpg",
+  "status": "AVAILABLE",
+  "updatedAt": 1797609600000
+ }
+]
