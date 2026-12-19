@@ -415,7 +415,7 @@ button.opt { width: 100%; text-align: left; }
 @media (min-width: 768px) { .how .plate { padding: 30px 32px 26px; } }
 .how h2 { margin: 0; font-size: 26px; line-height: 1.1; }
 .how ol { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 16px; counter-reset: s; }
-@media (min-width: 768px) { .how ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; } }
+@media (min-width: 768px) { .how ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; } }
 .how ol > li { display: grid; grid-template-columns: 44px 1fr; gap: 2px 12px; align-content: start; padding-top: 12px; border-top: 1px solid var(--ink); }
 @media (min-width: 768px) { .how ol > li { grid-template-columns: 1fr; gap: 8px; } }
 .how li > i { grid-row: span 2; width: 44px; height: 44px; display: grid; place-items: center; background: var(--ink); color: var(--lime); }
